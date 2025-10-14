@@ -1,0 +1,32 @@
+[
+    {
+        "name": "do laundry",
+        "due_date": "2025-10-15",
+        "completed": false
+    },
+    {
+        "name": "make tteoboki",
+        "due_date": "2025-10-15",
+        "completed": false
+    },
+    {
+        "name": "take medication",
+        "due_date": "2025-10-14",
+        "completed": false
+    },
+    {
+        "name": "wash car",
+        "due_date": "2025-10-16",
+        "completed": true
+    },
+    {
+        "name": "buy washing supplies",
+        "due_date": "2025-10-15",
+        "completed": false
+    },
+    {
+        "name": "buy anime merch present",
+        "due_date": "2025-10-21",
+        "completed": false
+    }
+]
